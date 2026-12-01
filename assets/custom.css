@@ -1,0 +1,11 @@
+/* Ajustements propres à O'Tropical (copiés après le gabarit). */
+
+/* Pause hivernale (annoncée sur Facebook mi-novembre 2026) : le statut « Ouvert · jusqu'à … »
+   calculé depuis les horaires Google serait faux tant que le restaurant est fermé.
+   À SUPPRIMER le jour de la réouverture (date à demander au restaurant). */
+.topbar .status, .hero-pills .pill:first-child { display: none; }
+
+/* Photo d'ouverture claire (assiette blanche) : voile un peu plus dense pour lire le texte centré */
+.v-hero-centre .hero-media::after {
+  background: linear-gradient(180deg, rgba(11, 26, 34, .55) 0%, rgba(11, 26, 34, .35) 35%, rgba(11, 26, 34, .88) 100%);
+}
